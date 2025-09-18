@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Update Page</title>
+  <style>
+    #text-box {
+      width: 300px;
+      border: 2px solid black;
+      padding: 10px;
+      margin-top: 15px;
+    }
+  </style>
+  <script>
+    function updateStyle() {
+      // get chosen color and width
+      const color = document.getElementById("colorInput").value;
+      const width = document.getElementById("widthInput").value;
+
+      // update text box styles
+      const box = document.getElementById("text-box");
+      box.style.color = color;
+      box.style.width = width + "px";
+    }
+  </script>
+</head>
+<body>
+  <h1>CSS Update Page</h1>
+  <p>Change the text color and width below:</p>
+
+  <label for="colorInput">Choose color: </label>
+  <input type="text" id="colorInput" placeholder="e.g. red or #00ff00"><br><br>
+
+  <label for="widthInput">Enter width (in pixels): </label>
+  <input type="number" id="widthInput" placeholder="e.g. 400"><br><br>
+
+  <button onclick="updateStyle()">Update</button>
+
+  <div id="text-box">
+    This is some sample text. Change my color and width!
+  </div>
+</body>
+</html>
